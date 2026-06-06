@@ -1,0 +1,18 @@
+<svg width="176" height="176" viewBox="0 0 176 176" fill="none" xmlns="http://www.w3.org/2000/svg">
+<foreignObject x="-19.8823" y="-19.8799" width="215.765" height="215.764"><div xmlns="http://www.w3.org/1999/xhtml" style="backdrop-filter:blur(20px);clip-path:url(#bgblur_0_102_137_clip_path);height:100%;width:100%"></div></foreignObject><g data-figma-bg-blur-radius="40">
+<rect x="88" y="20.8272" width="95" height="95" rx="11.5" transform="rotate(45 88 20.8272)" fill="#1B1B1B" fill-opacity="0.2"/>
+<rect x="88" y="20.8272" width="95" height="95" rx="11.5" transform="rotate(45 88 20.8272)" stroke="#E9C349"/>
+<path d="M82.4 81.4024L87.7 70.9023H88.3L93.6 81.4024H82.4V81.4024M86.5 105.102L69.25 84.4024H86.5V105.102V105.102M89.5 105.102V84.4024H106.75L89.5 105.102V105.102M96.9 81.4024L91.7 70.9023H102L107.25 81.4024H96.9V81.4024M68.75 81.4024L74 70.9023H84.3L79.1 81.4024H68.75V81.4024" fill="#E9C349"/>
+</g>
+<g filter="url(#filter1_f_102_137)">
+<rect x="40" y="40" width="96" height="96" rx="48" fill="#E9C349" fill-opacity="0.1"/>
+</g>
+<defs>
+<clipPath id="bgblur_0_102_137_clip_path" transform="translate(19.8823 19.8799)"><rect x="88" y="20.8272" width="95" height="95" rx="11.5" transform="rotate(45 88 20.8272)"/>
+</clipPath><filter id="filter1_f_102_137" x="0" y="0" width="176" height="176" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feGaussianBlur stdDeviation="20" result="effect1_foregroundBlur_102_137"/>
+</filter>
+</defs>
+</svg>
